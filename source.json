@@ -1,0 +1,170 @@
+{
+  "name": "Vini IPA Source",
+  "identifier": "com.vini272.altstore-source",
+  "subtitle": "Meus apps para AltStore Classic",
+  "description": "Fonte pessoal com os IPAs hospedados nas Releases do repositório.",
+  "website": "https://github.com/vini272/altstore-source",
+  "apps": [
+    {
+      "name": "CapCut",
+      "bundleIdentifier": "com.lemon.lvoverseas.100",
+      "developerName": "CapCut",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/capcut.png",
+      "versions": [
+        {
+          "version": "8.7.1",
+          "buildVersion": "8.7.1.11",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/CapCut-IPAOMTK.COM.ipa",
+          "size": 144912719,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Spotify",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/spotify.png",
+      "versions": [
+        {
+          "version": "9.1.66",
+          "buildVersion": "916602150",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/Spotify%2BIPAOMTK.ipa",
+          "size": 124041467,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "2.6.3",
+          "buildVersion": "2.6.3",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/ck4dqm.ipa",
+          "size": 87435216,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
+      "name": "Netflix VIP",
+      "bundleIdentifier": "com.chengzu.book",
+      "developerName": "Netflix",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/netflix.png",
+      "versions": [
+        {
+          "version": "3.3.4",
+          "buildVersion": "330004",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/HDFlix.NetFlixVIP._v3.3.4.ipa",
+          "size": 33669934,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "YouTube Music",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/youtube-music.png",
+      "versions": [
+        {
+          "version": "9.26.2",
+          "buildVersion": "9.26.2",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/YouTube_Music_tutuipa.ipa",
+          "size": 100227409,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "9.11.2",
+          "buildVersion": "9.11.2",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/iOS16.ytmu_2.4%2B9.11.2.ipa",
+          "size": 93336122,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "RyukGram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram / RyukGram",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/ryukgram.png",
+      "versions": [
+        {
+          "version": "439.0.0",
+          "buildVersion": "1021301964",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/RyukGram_1.3.3_IG439.0.0.ipa",
+          "size": 333529723,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "BHTikTokPlus",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "BHTikTokPlus",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/bhtiktok.png",
+      "versions": [
+        {
+          "version": "46.2.0",
+          "buildVersion": "462034",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/TikTok_Videos_Shop_%26_LIVE_BHTikTok-IPAOMTK.com.ipa",
+          "size": 448249120,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube OLED",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "YouTube OLED",
+      "subtitle": "IPA para instalação via AltStore Classic.",
+      "localizedDescription": "Aplicativo disponibilizado nesta fonte para sideload pelo AltStore Classic.",
+      "iconURL": "https://raw.githubusercontent.com/vini272/altstore-source/main/youtube-oled.png",
+      "versions": [
+        {
+          "version": "21.02.3",
+          "buildVersion": "21.02.3",
+          "date": "2026-08-12",
+          "localizedDescription": "Versão hospedada na fonte de Vini.",
+          "downloadURL": "https://github.com/vini272/altstore-source/releases/download/V1.0/YouTube_OLED_tutuipa.com.ipa",
+          "size": 127746378,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "featuredApps": [
+    "com.lemon.lvoverseas.100",
+    "com.spotify.client",
+    "com.chengzu.book",
+    "com.google.ios.youtubemusic",
+    "com.burbn.instagram",
+    "com.zhiliaoapp.musically",
+    "com.google.ios.youtube"
+  ],
+  "news": []
+}
